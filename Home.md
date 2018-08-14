@@ -68,3 +68,41 @@ Result: 8
 
 Another example on Fibonacci series:
 
+# iter() Function:
+
+
+s = 'hello'
+
+for i in s:
+    print(i)
+
+Result:
+
+h
+e
+l
+l
+o
+
+
+next(s)
+
+---------------------------------------------------------------------------
+TypeError                                 Traceback (most recent call last)
+<ipython-input-39-61c30b5fe1d5> in <module>()
+----> 1 next(s)
+
+TypeError: 'str' object is not an iterator
+
+
+Hence although the string object is iterable but we didn't convert it to generator. To turn this string to a generator:
+
+iter_s = iter(s)
+
+next(iter_s)
+
+result: 'h'
+
+next(iter_s)
+
+result: 'e'
