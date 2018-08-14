@@ -65,3 +65,6 @@ Result: 1
 next(yield_result)
 
 Result: 8
+
+Another example on Fibonacci series:
+
